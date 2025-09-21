@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../CSS/Estilos.css">
+  <link rel="icon" href="../IMG/flores amarillas.jpg" type="image/x-icon" />
+  <title>Flores Amarillas para Ti</title>
+</head>
+<body class="container">
+
+  <!-- Reproductor de audio oculto -->
+  <audio id="music" loop>
+    <source src="../AUDI/Flores Amarillas - Flores.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Mensaje emocional -->
+  <h1 class="titulo">
+    Estas flores amarillas son un reflejo de la alegría que traes a mi vida.<br>
+    Gracias por iluminar mis días con tu presencia.
+  </h1>
+
+  <!-- Imagen real de flores amarillas -->
+  <img src="../IMG/flores amarillas1.webp" alt="Flores amarillas" class="imagen-flores" >
+
+  <!-- Flores animadas en código -->
+  <div class="flowers">
+
+    <div class="flower flower--1">
+      <div class="flower_leafs flower_leafs--1">
+        <div class="flower_leaf flower_leaf--1"></div>
+        <div class="flower_leaf flower_leaf--2"></div>
+        <div class="flower_leaf flower_leaf--3"></div>
+        <div class="flower_leaf flower_leaf--4"></div>
+        <div class="flower__white-circle"></div>
+        <div class="flower_ligth flower_ligth--1"></div>
+        <div class="flower_ligth flower_ligth--2"></div>
+        <div class="flower_ligth flower_ligth--3"></div>
+        <div class="flower_ligth flower_ligth--4"></div>
+        <div class="flower_ligth flower_ligth--5"></div>
+        <div class="flower_ligth flower_ligth--6"></div>
+        <div class="flower_ligth flower_ligth--7"></div>
+        <div class="flower_ligth flower_ligth--8"></div>
+      </div>
+
+      <div class="flower__line">
+        <div class="flower_lineleafline_leaf--1"></div>
+        <div class="flower_lineleafline_leaf--2"></div>
+        <div class="flower_lineleafline_leaf--3"></div>
+        <div class="flower_lineleafline_leaf--4"></div>
+        <div class="flower_lineleafline_leaf--5"></div>
+        <div class="flower_lineleafline_leaf--6"></div>
+      </div>
+    </div>
+
+    <div class="flower flower--2">
+      <div class="flower_leaf flower_leafs--2">
+        <div class="flower_leaf flower_leaf--1"></div>
+        <div class="flower_leaf flower_leaf--2"></div>
+        <div class="flower_leaf flower_leaf--3"></div>
+        <div class="flower_leaf flower_leaf--4"></div>
+        <div class="flower__white-circle"></div>
+
+        <div class="flower_ligth flower_ligth--1"></div>
+        <div class="flower_ligth flower_ligth--2"></div>
+        <div class="flower_ligth flower_ligth--3"></div>
+        <div class="flower_ligth flower_ligth--4"></div>
+        <div class="flower_ligth flower_ligth--5"></div>
+        <div class="flower_ligth flower_ligth--6"></div>
+        <div class="flower_ligth flower_ligth--7"></div>
+        <div class="flower_ligth flower_ligth--8"></div>
+      </div>
+
+      <div class="flower__line">
+        <div class="flower_lineleafline_leaf--1"></div>
+        <div class="flower_lineleafline_leaf--2"></div>
+        <div class="flower_lineleafline_leaf--3"></div>
+        <div class="flower_lineleafline_leaf--4"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Botón para reproducir música (AHORA ABAJO de las flores) -->
+  <div style="text-align: center; margin-top: 40px;">
+    <button
+      onclick="document.getElementById('music').play()"
+      style="
+        background: linear-gradient(135deg, #FFD700, #FFC300);
+        color: #4B2E00;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 50px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        cursor: pointer;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      "
+      onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 6px 12px rgba(0,0,0,0.3)';"
+      onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0,0,0,0.2)';"
+    >
+      🌼 Escúchame 🌼
+    </button>
+  </div>
+
+  <!-- Script decorativo -->
+  <script src="../JS/javascrip.js"></script>
+</body>
+</html>
